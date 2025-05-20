@@ -85,4 +85,11 @@ Storybook은 옵션에 따라 바로바로 확인이 가능하고, 추후 Atom�
 ```
 npx storybook@latest init
 ```
+이 때, tailwind 속성이 storybook에 반영되지 않는 이슈가 있었다.
 
+이는 .storybook에 preview.ts파일에
+
+```
+import '../src/app/globals.css';
+```
+global.css를 불러와주면 적용된다.

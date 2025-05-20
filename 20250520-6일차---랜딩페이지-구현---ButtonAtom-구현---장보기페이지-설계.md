@@ -24,6 +24,48 @@
 그래서, 소셜로그인의 경우 className을 props로 받아 상황에 맞게 커스터마이징할 수 있도록 하였고,
 기본적으로는 위의 4가지 조건 및 이미지 추가여부에 대해 옵션을 설정할 수 있도록 설계했다.
 
+```jsx
+import { mergeClassNames } from '@/utils/domUtil';
+import Image from 'next/image';
+
+export enum BUTTON_COLOR {
+  POINT = 'POINT',
+  GRAY = 'GRAY',
+}
+
+export type ButtonAtomProps = {
+  imageSrc?: string;
+  color?: BUTTON_COLOR;
+  full?: boolean;
+} & JSX.IntrinsicElements['button'];
+
+const ButtonAtom: React.FC<ButtonAtomProps> = (props) => {
+  const { imageSrc, color = BUTTON_COLOR.POINT, full = false, children, className, disabled, ...rest } = props;
+
+  return (
+    <button
+      type="button"
+      className={mergeClassNames(
+        'px-6 py-5 bg-pointColor text-white text-xl leading-none rounded-xl relative flex justify-center items-center',
+        {
+          'bg-grayBtnColor text-white': color === BUTTON_COLOR.GRAY,
+          'w-full': full,
+          'bg-disabledBtnColor pointer-events-none': disabled,
+        },
+        className,
+      )}
+      {...rest}
+    >
+      {!!imageSrc && <Image src={imageSrc} className="absolute left-5" width={30} height={40} alt="logo" />}
+      {children}
+    </button>
+  );
+};
+
+export default ButtonAtom;
+
+```
+
 ### 데모버전에 대한 범위 재설정
 기존 랜딩페이지 / 장보기 페이지 구현에서 랜딩페이지 / 장바구니 생성페이지 / 장보기 페이지 로 확대하려고 한다.
 

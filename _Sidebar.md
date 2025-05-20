@@ -9,4 +9,4 @@
 - [[20250518 4일차 - 기본 레이아웃 구현]]
 - [[20250519 5일차 - 랜딩페이지 구현 (TitleComp DescriptionComp)]]
 - [[20250520 6일차 - 랜딩페이지 구현 + ButtonAtom 구현 장보기페이지 설계 storybook 도입]]
-- [[20250521 7일차 - Header BackButton 추가 + Github Copilot 사용시작
+- [[20250521 7일차 - Header BackButton 추가 + Github Copilot 사용시작]]

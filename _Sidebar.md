@@ -11,4 +11,4 @@
 - [[20250520 6일차 - 랜딩페이지 구현 + ButtonAtom 구현 장보기페이지 설계 storybook 도입]]
 - [[20250521 7일차 - Header BackButton 추가 + Github Copilot 사용시작]]
 - [[20250522 8일차 - TextAtom 구현 + createCart 페이지 구현]]
-- [[20250523 9일차 - Section, Input, Label Atom 구현 + Input Molecule 구현]]
+- [[20250523 9일차 - InputAtom 구현 ]]

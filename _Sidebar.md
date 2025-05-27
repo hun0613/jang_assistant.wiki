@@ -13,3 +13,4 @@
 - [[20250522 8일차 - TextAtom 구현 + createCart 페이지 구현]]
 - [[20250523 9일차 - InputAtom 구현 ]]
 - [[20250526 10일차 - Cart 관련 Atom 구현 ]]
+- [[20250527 11일차 - CounterAtom 구현 + createCart 데이터 저장 로직 구현 ]]

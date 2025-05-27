@@ -92,6 +92,7 @@ const CounterButton: React.FC<CounterButtonProps> = (props) => {
 
 그러면 모달에서는 uri를 보고있다가 변경되었을 때를 감지하고 해시 id값과 본인 모달의 id가 동일할 경우 모달을 열어주는 구조로 개선함.
 
+수정도 동일하게 uri를 활용 => 해당 id값을 쿼리 파라미터로 넣어서 해당 값을 가져오는 방식
 
 
 ## CreateCart 데이터 저장 로직 구현

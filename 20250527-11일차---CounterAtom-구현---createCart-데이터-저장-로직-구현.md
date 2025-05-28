@@ -105,6 +105,3 @@ const CounterButton: React.FC<CounterButtonProps> = (props) => {
 물론 onSubmit이나 handleSubmit같은 form태그의 기능을 쓰지 못해서 좀 아쉽긴하지만, 이 부분은 따로 onClick으로 걸어서 간단하게 구현할 수 있는 부분이다.
 
 이렇게 함으로써, 쓰이는 곳에서 모달을 불러온다라는 원칙도 유지하고 props drilling도 방지할 수 있어서 최선의 선택이라고 생각한다.
-
-
-## CreateCart 데이터 저장 로직 구현

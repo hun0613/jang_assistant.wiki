@@ -104,12 +104,17 @@ const RouteHandler = (): JSX.Element => {
         const url = new URL(getWindow()?.location.href || '');
         if (url.hash) {
           window.history.back();
-        } else {
-          window.removeEventListener('hashchange', clearHash);
         }
       };
-      window.addEventListener('hashchange', clearHash);
+      // 뒤로가기, 앞으로 가기
+      window.addEventListener('popstate', clearHash);
+
+      // 초기 마운트시 실행
       clearHash();
+
+      return () => {
+        window.removeEventListener('popstate', clearHash);
+      };
     }
   }, []);
 
@@ -120,4 +125,4 @@ export default RouteHandler;
 
 ```
 
-최초 랜더링 시나 페이지 새로고침 시, 해시가 있는 경우 해시가 없는 이전페이지로 back()을 해줘서 해시를 없애주는 로직이다.
+최초 랜더링 시나 페이지 새로고침 시 그리고 뒤로가기, 앞으로 가기를 통해 해시가 있는 페이지로 접근할 경우 해시가 없는 이전페이지로 back()을 해줘서 해시를 없애주는 로직이다.

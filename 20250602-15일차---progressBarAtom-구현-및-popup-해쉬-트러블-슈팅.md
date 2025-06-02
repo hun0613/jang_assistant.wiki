@@ -150,4 +150,6 @@ export default RouteHandler;
 그래서 StartShoppingGuideModal에서 shopping페이지로 route.push할 때 쿼리스트링으로 타이틀 값을 넘겨주었다.
 (아마, 추후 정식버전에서는 id값을 넘겨줄 예정이다.)
 
+그리고 shopping페이지는 Next.js의 동적 라우팅 방식을 사용해서 서버환경에서 title값을 가져올 수 있도록 하였다.
+
 이렇게 되면 shopping page단에서 localStorage에 접근하지 않고 title값을 가져올 수 있고, 처음 세웠던 page단에서 레이아웃의 골격과 배치를 담당한다는 원칙도 깨지지 않을 수 있다.

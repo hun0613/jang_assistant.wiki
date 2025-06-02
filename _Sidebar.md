@@ -18,3 +18,4 @@
 - [[20250528 12일차 - createCart 데이터 저장 로직 구현 ]]
 - [[20250529 13일차 - createCart 데모버전 가이드 모달 + 장보기 시작 안내 모달 구현 ]]
 - [[20250530 14일차 - vercel 배포 및 reactNative Webview 앱 개발 ]]
+- [[20250602 15일차 - progressBarAtom 구현 및 popup 해쉬 트러블 슈팅 ]]

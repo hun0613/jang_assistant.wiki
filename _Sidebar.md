@@ -20,3 +20,4 @@
 - [[20250530 14일차 - vercel 배포 및 reactNative Webview 앱 개발 ]]
 - [[20250602 15일차 - progressBarAtom 구현 및 popup 해쉬 트러블 슈팅 ]]
 - [[20250603 16일차 - shopping 페이지 구현 ]]
+- [[20250605 17일차 - shopping 페이지 구현 마무리 ]]

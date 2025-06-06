@@ -21,3 +21,4 @@
 - [[20250602 15일차 - progressBarAtom 구현 및 popup 해쉬 트러블 슈팅 ]]
 - [[20250603 16일차 - shopping 페이지 구현 ]]
 - [[20250605 17일차 - shopping 페이지 구현 마무리 ]]
+- [[20250606 18일차 - InputPriceAtom 구현 ]]
